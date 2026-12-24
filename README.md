@@ -1,1 +1,1 @@
-# College-Inventory-Mannagement-System
+# Assignment 2(User Stories)
